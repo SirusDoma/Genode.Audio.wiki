@@ -29,7 +29,7 @@ Here a proper example to use `SoundRecorder`:
         stopwatch.Start();
         
         // Now we need keep updating the sound system, this will also update the SoundRecorder while it's capturing
-        while (stopwatch.ElapsedMilliseconds < 1000f)
+        while (stopwatch.ElapsedMilliseconds < 10000f)
         {
             SoundSystem.Instance.Update(0);
         }
