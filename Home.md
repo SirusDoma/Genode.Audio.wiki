@@ -11,8 +11,8 @@ Refer to following Documentation to get started, from a simple playback to exten
 1. [Initialization](https://github.com/SirusDoma/Genode.Audio/wiki/Getting-Started-%5C-Initialization)
 2. [Creating and Playing `Sound`](https://github.com/SirusDoma/Genode.Audio/wiki/Getting-Started-%5C-Creating-and-Playing-Sound)
 3. [`SoundSystem` Update Housing](https://github.com/SirusDoma/Genode.Audio/wiki/Getting-Started-%5C-SoundSystem-Update-Housing)
-4. [Record Audio](https://github.com/SirusDoma/Genode.Audio/wiki/Getting-Started-%5C-Recording-Audio)
-5. Clean up
+4. [Recording Audio](https://github.com/SirusDoma/Genode.Audio/wiki/Getting-Started-%5C-Recording-Audio)
+5. [Clean up](https://github.com/SirusDoma/Genode.Audio/wiki/Getting-Started-%5C-Clean-Up)
 
 ## Extending Audio Engine
 1. Extend Audio Engine capabilities
