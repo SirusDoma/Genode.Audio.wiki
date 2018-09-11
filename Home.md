@@ -12,10 +12,8 @@ Refer to following Documentation to get started, from a simple playback to exten
 2. Creating and Playing `Sound` object
 3. Modify audio properties
 4. `SoundSystem` update housing
-5. Clean up
-
-## Recording
-1. Record audio from your mic
+5. Record audio from your mic
+6. Clean up
 
 ## Extending Audio Engine
 1. Extend Audio Engine capabilities
