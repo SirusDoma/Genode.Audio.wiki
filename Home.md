@@ -8,7 +8,7 @@ In addition to low latency, the playback also utilize it's own native handle poo
 Refer to following Documentation to get started, from a simple playback to extending your own streaming implementation: 
 
 ## Getting Started
-1. Initialization
+1. [Initialization](https://github.com/SirusDoma/Genode.Audio/wiki/Getting-Started-%5C-Initialization)
 2. Creating and Playing `Sound` object
 3. Modify audio properties
 4. `SoundSystem` update housing
