@@ -9,11 +9,10 @@ Refer to following Documentation to get started, from a simple playback to exten
 
 ## Getting Started
 1. [Initialization](https://github.com/SirusDoma/Genode.Audio/wiki/Getting-Started-%5C-Initialization)
-2. Creating and Playing `Sound` object
-3. Modify audio properties
-4. `SoundSystem` update housing
-5. Record audio from your mic
-6. Clean up
+2. [Creating and Playing `Sound`](https://github.com/SirusDoma/Genode.Audio/wiki/Getting-Started-%5C-Creating-and-Playing-Sound)
+3. `SoundSystem` update housing
+4. Record audio from your mic
+5. Clean up
 
 ## Extending Audio Engine
 1. Extend Audio Engine capabilities
