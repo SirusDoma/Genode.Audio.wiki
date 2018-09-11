@@ -1,4 +1,4 @@
-# Getting Started \ Creating and Playing `Sound`
+# Creating and Playing `Sound`
 In this section we will load and then play the loaded `Sound`.  
 We'll also introduce `BufferMode` to optimize your program memory and cpu cost as well as the latency of the audio.
 
