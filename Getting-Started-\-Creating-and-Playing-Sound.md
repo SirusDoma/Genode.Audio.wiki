@@ -98,4 +98,4 @@ After you finish with the `Sound` and `SoundChannel`, it is recommended that you
 
 Internally, `SoundSystem` will attempt to recycle unused audio resources, this allow the playback to save memory and cpu usage and overcome `Sound` instancing problem.
 
-More about Clean Up, click [here](https://github.com/SirusDoma/Genode.Audio/wiki/Getting-Started-\-Clean-Up).
+More about Clean Up, click [here](https://github.com/SirusDoma/Genode.Audio/wiki/Getting-Started-%5C-Clean-Up).
