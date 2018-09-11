@@ -23,4 +23,6 @@ This documentation still not yet cover this topic, however here's general idea t
 2. It also possible to extend `SoundRecorder<T>` to record with different destination than `Sound` object. You will have to supply type parameter of `T` to define where the recorded audio stored. This is useful for VoIP as you can write the recorded audio data directly to network stream without saving it to memory or disk.
 3. Lastly, you can implement `SoundStream` to support audio format that not supproted by the engine, or streaming from different source (e.g: stream audio from network)
 
-Those mentioned class are abstract class, there's few method you have to implement. For now, refer to XML document for more information.
+Those mentioned class are abstract classes, there's few method you have to implement. For `SoundReader`, `SoundWriter` and `SoundRecorder`, you will need to register their type to `SoundProcessorFactory` class. 
+
+For more information, refer to XML documentation of the codes.
