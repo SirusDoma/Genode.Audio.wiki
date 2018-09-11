@@ -96,4 +96,4 @@ Here's the example of codes that modify all available properties of `SoundChanne
 
 After you finish with the `Sound` and `SoundChannel`, it is recommended that you dispose `Sound` object but **NOT** `SoundChannel`! You still have the control to dispose them however. Internally, `SoundSystem` will attempt to recycle unused audio resources, this allow the playback to save memory and cpu usage and overcome `Sound` instancing problem.
 
-More about [Clean Up](https://github.com/SirusDoma/Genode.Audio/wiki/Getting-Started-\-Clean-Up), click here.
+More about Clean Up, click [here](https://github.com/SirusDoma/Genode.Audio/wiki/Getting-Started-\-Clean-Up).
