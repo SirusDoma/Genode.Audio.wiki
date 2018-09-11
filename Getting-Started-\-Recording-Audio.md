@@ -1,7 +1,6 @@
 # Recording Audio
-In addition to playback, you can also record audio from audio input device. You can either left the audio device to default or pick them manually.
+In addition to playback, you can also record audio from audio input device. You can either left the audio device to default or pick them manually.  
 
-## Capturing the audio
 To initiate audio capture, use following codes:
 
 ```c#
