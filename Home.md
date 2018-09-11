@@ -3,7 +3,7 @@ Genode.Audio a simple yet powerful Cross-platform Audio Engine which is provides
 
 The initial idea of the engine is to serve a certain rhythm game project. Therefore, the engine has very low latency due to satisfy the game requirement.  
 
-In addition to low latency, the playback also utilize it's own native handle pool. As the result, this allow the user to overcome sound instancing problem of OpenAL. While there's no limit of the number instantiated `Sound` object, OpenAL limitation still there. The engine will only able to handle 256 of playing `SoundChannel` simultaneously.
+In addition to low latency, the playback also utilize it's own native handle pool. This will allow the consumer to overcome sound instancing problem of OpenAL. While there's no limit of the number instantiated `Sound` object, OpenAL limitation still there. The engine will only able to handle 256 of playing `SoundChannel` simultaneously.
 
 Refer to following Documentation to get started, from a simple playback to extending your own streaming implementation: 
 
