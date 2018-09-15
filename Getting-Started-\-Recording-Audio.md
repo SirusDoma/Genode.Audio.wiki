@@ -31,6 +31,7 @@ Here a proper example to use `SoundRecorder`:
         // Now we need keep updating the sound system, this will also update the SoundRecorder while it's capturing
         while (stopwatch.ElapsedMilliseconds < 10000f)
         {
+            // It is good opportunity to update the sound system
             SoundSystem.Instance.Update(0);
         }
 
