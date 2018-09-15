@@ -9,10 +9,10 @@ Unlike previous version, you will not instantiate `Sound` object directly instea
     // This will load the sound with Sample as the Buffer Mode
     Sound sfx = SoundSystem.Instance.LoadSound("orchestral.wav");
 
-    // This one will stream instead of load it as a sample
+    // This one will stream instead of as a sample
     Sound music = SoundSystem.Instance.LoadSound("orchestral.ogg", BufferMode.Stream);
 
-    // You can also load it from an array of bytes that hold audio binary data
+    // You can also load the sound from an array of bytes that hold audio binary data
     byte[] sampleData = ... // load from the source
     Sound soundFromBytes = SoundSystem.Instance.LoadSound(sampleData, BufferMode.Sample);
 
@@ -80,7 +80,7 @@ Here's the example of codes that modify all available properties of `SoundChanne
     channel.Attenuation = 5f;
 
     // Set the 3D Position of the sound in 3D Plane.
-    channel.Position = new Cgen.Vector3(1, 2, 3);
+    channel.Position = new System.Numerics.Vector3(1, 2, 3);
 
     // The sound will loop.
     channel.IsLooping = true;
