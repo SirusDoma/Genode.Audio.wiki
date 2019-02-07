@@ -4,7 +4,7 @@ It is recommended for the consumer to clean up the resources once one or more au
 
 ## Disposing `Sound`
 
-`Sound` contain audio samples, either decoded or streamed this object hold the most expensive object in the engine. You can dispose the object once it no longer in use. However, you must aware that none of any `SoundChannel` using this instance of `Sound` object, all channels must be stopped before disposing associated `Sound` object.  
+`Sound` contain audio samples, either decoded or streamed this object hold the most expensive resource in the engine. You can dispose the object once it no longer in use. However, you must aware that none of any `SoundChannel` using this instance of `Sound` object, all channels must be stopped before disposing associated `Sound` object.  
 
 Otherwise, it may lead undefined behavior or crash.
 
